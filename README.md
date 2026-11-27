@@ -1,8 +1,7 @@
 ### Hi, I'm Raffaele 👋
 
 I'm a Computer Engineer from Salerno, Italy. I'm finishing my MSc in Computer Engineering at the University of Salerno
-(**Artificial Intelligence and Intelligent Robotics** track), after a BSc in Computer Engineering at the same university,
-and I'm looking for **AI Engineer / ML Engineer** roles.
+(**Artificial Intelligence and Intelligent Robotics** track), after a BSc in Computer Engineering at the same university.
 
 During my master's I've worked with deep learning in many different settings, from perception models that run on video
 to LLM agents that answer questions over documents, building each system from the dataset up to its evaluation.
